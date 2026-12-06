@@ -20,3 +20,4 @@ Change both right after the first login.
 - Import (admin): CSV or Excel with Scholar_Name, Email, Department, Registration_Date (YYYY-MM-DD), Research_Progress_Percent; optional Research_Title, Expected_Viva_Date. A preview comes first. New scholars get a one-time temporary password, shown once.
 - Not included yet: email deadline reminders, password reset by email, assigning scholars to a specific supervisor.
 - 
+
