@@ -19,3 +19,4 @@ Change both right after the first login.
 - Passwords are hashed on the server (scrypt). Sessions use HttpOnly, SameSite=Strict, Secure cookies. Login attempts are limited to 10 per 15 minutes.
 - Import (admin): CSV or Excel with Scholar_Name, Email, Department, Registration_Date (YYYY-MM-DD), Research_Progress_Percent; optional Research_Title, Expected_Viva_Date. A preview comes first. New scholars get a one-time temporary password, shown once.
 - Not included yet: email deadline reminders, password reset by email, assigning scholars to a specific supervisor.
+- 
